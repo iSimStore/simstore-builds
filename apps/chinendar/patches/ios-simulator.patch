@@ -1,0 +1,33 @@
+diff --git a/Chinendar.xcodeproj/project.xcproj b/Chinendar.xcodeproj/project.xcproj
+index a9342cc..1c74556 100644
+--- a/Chinendar.xcodeproj/project.xcproj
++++ b/Chinendar.xcodeproj/project.xcproj
+@@ -680,7 +680,7 @@
+       "children": [
+         { "path": "<PRODUCTS>/Chinendar.app", "id": "D2E4E0E226F7C73E002F3716", "type": "wrapper.application", "index": false },
+         { "path": "<PRODUCTS>/Chinendar.app", "id": "B3515CAB29F6147100E6BCDC", "type": "wrapper.application", "index": false },
+-        { "path": "<PRODUCTS>/Chinendar.app", "id": "B39085FE2A0314DD00943F2B", "type": "wrapper.application", "index": false, "target-membership": [ { "build-phase": "Chinendar iOS/copy/Embed Watch Content", "header-preservation": "remove-on-copy" } ] },
++        { "path": "<PRODUCTS>/Chinendar.app", "id": "B39085FE2A0314DD00943F2B", "type": "wrapper.application", "index": false },
+         { "path": "<PRODUCTS>/Chinendar Widget.appex", "id": "B3E1D6C62A0AB43E00F2905A", "type": "wrapper.app-extension", "index": false, "target-membership": [ { "build-phase": "Chinendar Mac/copy/Embed Foundation Extensions", "header-preservation": "remove-on-copy" } ] },
+         { "path": "<PRODUCTS>/Chinendar Widget.appex", "id": "B3CC8B972A0B30BB0063DE44", "type": "wrapper.app-extension", "index": false, "target-membership": [ { "build-phase": "Chinendar iOS/copy/Embed Foundation Extensions", "header-preservation": "remove-on-copy" } ] },
+         { "path": "<PRODUCTS>/Chinendar Widget.appex", "id": "B3CC8BEE2A0C7E300063DE44", "type": "wrapper.app-extension", "index": false, "target-membership": [ { "build-phase": "Chinendar Watch/copy/Embed Foundation Extensions", "header-preservation": "remove-on-copy" } ] },
+@@ -764,7 +764,6 @@
+       "product-type": "application",
+       "last-swift-migration": "14.3",
+       "dependencies": [
+-        "Chinendar Watch",
+         "iOS Widget Extension",
+       ],
+       "build-phases": [
+@@ -772,11 +771,6 @@
+         "frameworks",
+         "resources",
+         {
+-          "kind": "copy",
+-          "name": "Embed Watch Content",
+-          "bundle-base-path": "build-products-directory",
+-          "relative-path": "$(CONTENTS_FOLDER_PATH)/Watch",
+-        }, {
+           "kind": "copy",
+           "name": "Embed Foundation Extensions",
+           "bundle-base-path": "plugins-directory",
