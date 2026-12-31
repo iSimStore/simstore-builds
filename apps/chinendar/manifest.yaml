@@ -1,0 +1,12 @@
+id: chinendar
+name: Chinendar
+
+source:
+  license: GPL-3.0-only
+  repository: https://github.com/LEOYoon-Tsaw/Chinendar
+  version: "7.0.0"
+  revision: 20687c0ee76d6f43edec1b98c35231411290adaf
+
+build:
+  script: build.sh
+  deploymentTarget: "27.0"
